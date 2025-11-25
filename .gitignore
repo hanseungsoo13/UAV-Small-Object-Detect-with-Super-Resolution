@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.jpg
+*.png
+*.pth
+*.zip
+small-weak-UVA-object-dataset/
+
+# Virtual environments
+.venv
